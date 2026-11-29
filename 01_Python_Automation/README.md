@@ -26,6 +26,11 @@ Python, Lists, For Loops, String Processing, F-Strings, Context Managers, File R
 
 Development of a Python-based automation tool that dynamically detects existing directories, automatically creates corresponding subfolders, and classifies files by their extensions. Files are automatically organized into Images, Documents, and Others across multiple directories without manual intervention.
 
+#### Code Optimization
+
+Refactoring of the original implementation by replacing multiple conditional statements with a dictionary-based approach. The optimized implementation improves code readability, maintainability, and extensibility. Additionally, file overwrite protection was implemented to prevent existing files with identical names from being overwritten.
+
+
 #### Skills Applied
 
-Python, OS Module, Shutil Module, Directory Management, File Path Management, Nested For Loops, Conditional Statements, String Processing, File Extension Detection, Automated Directory Creation, File Classification, Automated File Sorting, File & Folder Automation.
+Python, OS Module, Shutil Module, Directory Management, File Path Management, Nested For Loops, Conditional Statements, String Processing, File Extension Detection, Automated Directory Creation, File Classification, Automated File Sorting, File & Folder Automation, Python Dictionaries, Key-Value Mapping, Code Refactoring, File Overwrite Protection
