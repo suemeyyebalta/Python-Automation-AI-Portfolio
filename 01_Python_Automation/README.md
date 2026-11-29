@@ -28,9 +28,9 @@ Development of a Python-based automation tool that dynamically detects existing 
 
 #### Code Optimization
 
-Refactoring of the original implementation by replacing multiple conditional statements with a dictionary-based approach. The optimized implementation improves code readability, maintainability, and extensibility. Additionally, file overwrite protection was implemented to prevent existing files with identical names from being overwritten.
+Refactoring of the original implementation by replacing multiple conditional statements with a dictionary-based approach. The optimized implementation improves code readability, maintainability, and extensibility. Unknown file types and files without extensions are automatically assigned to the "Others" directory using a default value. Additionally, file overwrite protection was implemented to prevent existing files with identical names from being overwritten.
 
 
 #### Skills Applied
 
-Python, OS Module, Shutil Module, Directory Management, File Path Management, Nested For Loops, Conditional Statements, String Processing, File Extension Detection, Automated Directory Creation, File Classification, Automated File Sorting, File & Folder Automation, Python Dictionaries, Key-Value Mapping, Code Refactoring, File Overwrite Protection
+Python, OS Module, Shutil Module, Directory Management, File Path Management, Nested For Loops, Conditional Statements, String Processing, File Extension Detection, Automated Directory Creation, File Classification, Automated File Sorting, File & Folder Automation, Python Dictionaries, Key-Value Mapping, Code Refactoring, File Overwrite Protection, Default Value Handling, Fallback Logic 
